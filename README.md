@@ -26,7 +26,7 @@
 
 
 
-- How to reach me *benkraouda.moh@glail.com*
+- How to reach me *benkraouda.moh@gmail.com*
 
 
 
